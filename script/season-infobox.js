@@ -248,27 +248,32 @@ const seasons = [
   },
 ];
 
-function buildSeasonNavInfobox() {
-  const currentPath = window.location.pathname;
-  const idx = seasons.findIndex((s) => currentPath.includes(s.path));
-  if (idx === -1) return;
+const buildSeasonNavigationInfobox = function () {
+  const presentPath = window.location.pathname;
+  const index = seasons.findIndex((s) => presentPath.includes(s.path));
 
-  const prev = idx > 0 ? seasons[idx - 1] : null;
-  const curr = seasons[idx];
-  const next = idx < seasons.length - 1 ? seasons[idx + 1] : null;
+  if (index === -1) {
+    return;
+  }
 
-  const nav = document.createElement("div");
-  nav.className = "infobox-nav";
-  nav.innerHTML = `
-    <span class="infobox-nav-title">${curr.navTitle}</span>
+  const previous = index > 0 ? seasons[index - 1] : null;
+  const current = seasons[index];
+  const next = index < seasons.length - 1 ? seasons[index + 1] : null;
+
+  const navigation = document.createElement("div");
+  navigation.className = "infobox-nav";
+  navigation.innerHTML = `
+    <span class="infobox-nav-title">${current.navTitle}</span>
     <div class="infobox-nav-links">
-      ${prev ? `<a href="${prev.path}">« ${prev.year}</a>` : `<span class="nav-disabled"></span>`}
-      ${next ? `<a href="${next.path}">${next.year} »</a>` : `<span class="nav-disabled"></span>`}
+      ${previous ? `<a href="${previous.path}">&#171; ${previous.year}</a>` : `<span class="nav-disabled"></span>`} 
+      ${next ? `<a href="${next.path}"> ${next.year} &#187;</a>` : `<span class="nav-disabled"></span>`} 
     </div>
-  `;
+    `;
 
   const infobox = document.querySelector(".infobox");
-  if (infobox) infobox.appendChild(nav);
-}
+  if (infobox) {
+    infobox.appendChild(navigation);
+  }
+};
 
-buildSeasonNavInfobox();
+buildSeasonNavigationInfobox();
