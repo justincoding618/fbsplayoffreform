@@ -276,15 +276,15 @@ const buildSeasonNavigationInfobox = function () {
   }
 };
 
-const loadSeasons = async function () {
+const loadSeasons = function () {
   try {
-    const response = await fetch(`${base}/json/season-nav-infobox.json`);
+    const response = fetch(`${base}/json/season-nav-infobox.json`);
 
     if (!response.ok) {
       throw new Error(`HTTP error: ${response.status}`);
     }
 
-    seasons = await response.json();
+    seasons = response.json();
 
     seasons = seasons.map((season) => ({
       ...season,
