@@ -276,24 +276,15 @@ const buildSeasonNavigationInfobox = function () {
   }
 };
 
-const loadSeasons = function () {
-  try {
-    const response = fetch(`${base}/json/season-nav-infobox.json`);
-
-    if (!response.ok) {
-      throw new Error(`HTTP error: ${response.status}`);
-    }
-
-    seasons = response.json();
-
-    seasons = seasons.map((season) => ({
+fetch(`${base}/json/season-nav-infobox.json`)
+  .then((response) => response.json())
+  .then((data) => {
+    seasons = data.map((season) => ({
       ...season,
       path: `${base}${season.path}`,
     }));
     buildSeasonNavigationInfobox();
-  } catch (error) {
-    console.error("Could not load season data:", error);
-  }
-};
+  })
+  .catch((error) => console.error("Error fetching JSON:", error));
 
 // buildSeasonNavigationInfobox();
