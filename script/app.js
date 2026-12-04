@@ -82,7 +82,7 @@ loadHeadFeature("preconnect", "https://fonts.googleapis.com");
 loadHeadFeature("preconnect", "https://fonts.gstatic.com");
 loadHeadFeature(
   "stylesheet",
-  "https://fonts.googleapis.com/css2?family=Exo+2:ital,wght@0,100..900;1,100..900&display=swap",
+  "https://fonts.googleapis.com/css2?family=Outfit:wght@100..900&display=swap",
 );
 loadHeadFeature("stylesheet", `${base}/css/style.css`);
 loadHeadFeature(
