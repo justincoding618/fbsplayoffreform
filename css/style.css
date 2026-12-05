@@ -513,7 +513,7 @@ blockquote {
   img {
     max-width: auto;
     height: auto;
-    flex-shrink: 1;
+    flex-shrink: 0;
   }
   h2 {
     font-size: 1.5rem;
