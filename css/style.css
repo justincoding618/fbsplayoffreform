@@ -473,9 +473,6 @@ a:on-click {
   font-style: italic;
 }
 
-/* ==================== NAVBAR STYLES ==================== */
-
-/* Base Container */
 .mobile-container {
   position: fixed;
   top: 0;
@@ -514,7 +511,7 @@ blockquote {
     margin-bottom: 0.5rem;
   }
   img {
-    max-width: 50%;
+    max-width: auto;
     height: auto;
     flex-shrink: 1;
   }
