@@ -637,6 +637,9 @@ blockquote {
   .box ul {
     font-size: 12px;
   }
+  .warning-box {
+    font-size: 12px;
+  }
   th {
     font-size: 11px;
   }
