@@ -14,6 +14,9 @@ const buildSeasonNavigationInfobox = function () {
   const current = seasons[index];
   const next = index < seasons.length - 1 ? seasons[index + 1] : null;
 
+  const infoboxTitle = document.querySelector(".infobox-title");
+  infoboxTitle.innerHTML = `${current.infoboxTitle}`;
+
   const navigation = document.createElement("div");
   navigation.className = "infobox-nav";
   navigation.innerHTML = `
