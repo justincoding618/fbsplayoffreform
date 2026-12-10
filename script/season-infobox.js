@@ -26,7 +26,7 @@ const loadSeasonInfobox = async function (htmlFile, elementName) {
 
 const buildSeasonNavigationInfobox = async function () {
   const infoboxContainer = await loadSeasonInfobox(
-    "/reusable/season-infobox.html",
+    `${base}/reusable/season-infobox.html`,
     "infobox",
   );
   if (!infoboxContainer) return;
