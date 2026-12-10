@@ -1,5 +1,5 @@
 // Define all the functions first
-const loadTable = function (htmlFile, elementName) {
+const loadReusableHTML = function (htmlFile, elementName) {
   fetch(htmlFile)
     .then((response) => {
       if (!response.ok) {
@@ -58,25 +58,16 @@ function closeAllSubMenus() {
 
 const base = "/fbsplayoffreform";
 
-$(function () {
-  $("#navbar-placeholder").load(`${base}/reusable/navbar.html`);
-});
-
-$(function () {
-  $("#footer").load(`${base}/reusable/footer.html`);
-});
-
-$(function () {
-  $("#season-nav").load(`${base}/reusable/season-navbar.html`);
-});
-
-loadTable(`${base}/reusable/newyearsixtable.html", "ny6table`);
-loadTable(`${base}/reusable/homefield.html`, "homefield");
-loadTable(
+loadReusableHTML(`${base}/reusable/navbar.html`, "navbar-placeholder");
+loadReusableHTML(`${base}/reusable/footer.html`, "footer");
+loadReusableHTML(`${base}/reusable/season-navbar.html`, "season-nav");
+loadReusableHTML(`${base}/reusable/newyearsixtable.html", "ny6table`);
+loadReusableHTML(`${base}/reusable/homefield.html`, "homefield");
+loadReusableHTML(
   `${base}/reusable/homefieldquarterfinal.html`,
   "homefieldquarterfinal",
 );
-loadTable(`${base}/reusable/playoff-field-table.html`, "season-table");
+loadReusableHTML(`${base}/reusable/playoff-field-table.html`, "season-table");
 
 loadHeadFeature("preconnect", "https://fonts.googleapis.com");
 loadHeadFeature("preconnect", "https://fonts.gstatic.com");
