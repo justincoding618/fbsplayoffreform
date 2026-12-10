@@ -61,7 +61,7 @@ const base = "/fbsplayoffreform";
 loadReusableHTML(`${base}/reusable/navbar.html`, "navbar-placeholder");
 loadReusableHTML(`${base}/reusable/footer.html`, "footer");
 loadReusableHTML(`${base}/reusable/season-navbar.html`, "season-nav");
-loadReusableHTML(`${base}/reusable/newyearsixtable.html", "ny6table`);
+loadReusableHTML(`${base}/reusable/newyearsixtable.html`, "ny6table");
 loadReusableHTML(`${base}/reusable/homefield.html`, "homefield");
 loadReusableHTML(
   `${base}/reusable/homefieldquarterfinal.html`,
