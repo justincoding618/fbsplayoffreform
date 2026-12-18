@@ -68,6 +68,18 @@ loadReusableHTML(
   "homefieldquarterfinal",
 );
 loadReusableHTML(`${base}/reusable/playoff-field-table.html`, "season-table");
+loadReusableHTML(
+  `${base}/reusable/regular-season-structure-present.html`,
+  "present-regular-season",
+);
+loadReusableHTML(
+  `${base}/reusable/regular-season-structure-2006-26.html`,
+  "season-structure-2006-26",
+);
+loadReusableHTML(
+  `${base}/reusable/playoff-schedule-comparison.html`,
+  "schedule-comparison-table",
+);
 
 loadHeadFeature("preconnect", "https://fonts.googleapis.com");
 loadHeadFeature("preconnect", "https://fonts.gstatic.com");
