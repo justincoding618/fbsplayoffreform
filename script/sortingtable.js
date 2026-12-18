@@ -1,4 +1,8 @@
-const loadReusableTableHTML = function (htmlFile, elementName, tableID) {
+const loadReusableSortableTableHTML = function (
+  htmlFile,
+  elementName,
+  tableID,
+) {
   fetch(htmlFile)
     .then((response) => {
       if (!response.ok) {
@@ -19,52 +23,52 @@ const loadReusableTableHTML = function (htmlFile, elementName, tableID) {
     });
 };
 
-loadReusableTableHTML(
+loadReusableSortableTableHTML(
   `${base}/reusable/division-iii.html`,
   "d-iii-table",
   "division-iii",
 );
-loadReusableTableHTML(
+loadReusableSortableTableHTML(
   `${base}/reusable/division-ii.html`,
   "d-ii-table",
   "division-ii",
 );
-loadReusableTableHTML(
+loadReusableSortableTableHTML(
   `${base}/reusable/division-i-fcs.html`,
   "d-i-fcs-table",
   "division-i-fcs",
 );
-loadReusableTableHTML(
+loadReusableSortableTableHTML(
   `${base}/reusable/postseason-composition.html`,
   "d-i-postseason-table",
   "postseason-composition",
 );
-loadReusableTableHTML(
+loadReusableSortableTableHTML(
   `${base}/reusable/playoff-appearances.html`,
   "playoff-appearances-table",
   "playoff-appearances",
 );
-loadReusableTableHTML(
+loadReusableSortableTableHTML(
   `${base}/reusable/former-division-i-fbs-teams.html`,
   "former-d-i-fbs-teams-table",
   "former-fbs-teams",
 );
-loadReusableTableHTML(
+loadReusableSortableTableHTML(
   `${base}/reusable/playoff-drought.html`,
   "playoff-drought-table",
   "playoff-drought",
 );
-loadReusableTableHTML(
+loadReusableSortableTableHTML(
   `${base}/reusable/longest-streaks.html`,
   "longest-streak-table",
   "longest-streaks",
 );
-loadReusableTableHTML(
+loadReusableSortableTableHTML(
   `${base}/reusable/active-longest-streak.html`,
   "longest-active-streak-table",
   "current-longest-active-streak",
 );
-loadReusableTableHTML(
+loadReusableSortableTableHTML(
   `${base}/reusable/active-fbs-teams-no-appearances.html`,
   "active-teams-no-appearance-table",
   "active-teams-no-appearance",
