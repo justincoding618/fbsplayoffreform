@@ -261,6 +261,12 @@ tr:hover {
   border-radius: 5px;
   box-shadow: 2px 2px 2px #000;
 }
+.section-card .danger-text {
+  color: #ba0c2f;
+}
+.section-card .solution-text {
+  color: #154733;
+}
 .section-card h3 {
   margin-top: 0;
   color: #009cde;
