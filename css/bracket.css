@@ -123,7 +123,7 @@
   padding: 10px;
   border-radius: 8px;
   border: 2px solid #d3d1d1;
-  box-shadow: 0px 2px 0px 2px #d3d1d1;
+  box-shadow: 2px 2px 2px #000;
   position: relative;
   flex-direction: row;
   flex-wrap: wrap-reverse;
