@@ -289,6 +289,7 @@ tr:hover {
   padding: 20px;
   border-radius: 5px;
   margin: 20px 0;
+  box-shadow: 2px 2px 2px #000;
 }
 
 details {
@@ -317,6 +318,7 @@ details[open] summary {
   padding: 20px;
   border-radius: 5px;
   margin: 20px 0;
+  box-shadow: 2px 2px 2px #000;
 }
 
 footer {
