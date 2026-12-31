@@ -121,6 +121,7 @@
 .regional-box {
   margin: 10px;
   padding: 10px;
+  background-color: #f8f9fa;
   border-radius: 8px;
   border: 2px solid #d3d1d1;
   box-shadow: 2px 2px 2px #000;
