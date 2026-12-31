@@ -67,6 +67,10 @@ loadReusableHTML(
   `${base}/reusable/homefieldquarterfinal.html`,
   "homefieldquarterfinal",
 );
+loadReusableHTML(
+  `${base}/reusable/division-i-fcs-bye-record.html`,
+  "fcsbyerecord",
+);
 loadReusableHTML(`${base}/reusable/playoff-field-table.html`, "season-table");
 loadReusableHTML(
   `${base}/reusable/regular-season-structure-present.html`,
