@@ -261,23 +261,30 @@ tr:hover {
   border-radius: 5px;
   box-shadow: 2px 2px 2px #000;
 }
-.section-card .danger-text {
-  color: #ba0c2f;
+.section-card h2 {
+  margin-top: 0;
 }
-.section-card .solution-text {
-  color: #154733;
-}
+
 .section-card h3 {
   margin-top: 0;
-  color: #009cde;
 }
+
 .section-card a {
   font-weight: bold;
   color: #009cde;
   text-decoration: none;
 }
+
 .section-card a:hover {
   text-decoration: underline;
+}
+
+.section-card .danger-text {
+  color: #ba0c2f;
+}
+
+.section-card .solution-text {
+  color: #154733;
 }
 .intro-box {
   background-color: #e7f3ff;
