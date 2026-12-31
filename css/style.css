@@ -256,18 +256,18 @@ tr:hover {
 
 .section-card {
   background-color: #f8f9fa;
-  border-left: 5px solid #0088ce;
   padding: 20px;
   margin: 20px 0;
   border-radius: 5px;
+  box-shadow: 2px 2px 2px #000;
 }
 .section-card h3 {
   margin-top: 0;
-  color: #0088ce;
+  color: #009cde;
 }
 .section-card a {
   font-weight: bold;
-  color: #0088ce;
+  color: #009cde;
   text-decoration: none;
 }
 .section-card a:hover {
