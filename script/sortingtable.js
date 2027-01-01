@@ -73,3 +73,8 @@ loadReusableSortableTableHTML(
   "active-teams-no-appearance-table",
   "active-teams-no-appearance",
 );
+loadReusableSortableTableHTML(
+  `${base}/reusable/most-teams-sent.html`,
+  "most-teams-sent-table",
+  "most-teams-sent",
+);
