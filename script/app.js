@@ -84,6 +84,7 @@ loadReusableHTML(
   `${base}/reusable/playoff-schedule-comparison.html`,
   "schedule-comparison-table",
 );
+loadReusableHTML(`${base}/reusable/payout-reference.html`, "payout-reference");
 
 loadHeadFeature("preconnect", "https://fonts.googleapis.com");
 loadHeadFeature("preconnect", "https://fonts.gstatic.com");
