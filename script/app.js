@@ -71,6 +71,18 @@ loadReusableHTML(
   `${base}/reusable/division-i-fcs-bye-record.html`,
   "fcsbyerecord",
 );
+loadReusableHTML(
+  `${base}/reusable/division-ii-bye-record-24-teams.html`,
+  "dii24teambyerecord",
+);
+loadReusableHTML(
+  `${base}/reusable/division-ii-bye-record-28-teams.html`,
+  "dii28teambyerecord",
+);
+loadReusableHTML(
+  `${base}/reusable/division-iii-bye-record.html`,
+  "diiiteambyerecord",
+);
 loadReusableHTML(`${base}/reusable/playoff-field-table.html`, "season-table");
 loadReusableHTML(
   `${base}/reusable/regular-season-structure-present.html`,
